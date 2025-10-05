@@ -1,7 +1,8 @@
-[gd_scene load_steps=14 format=3 uid="uid://bdhgwtdpvbr7q"]
+[gd_scene load_steps=15 format=3 uid="uid://bdhgwtdpvbr7q"]
 
 [ext_resource type="Texture2D" uid="uid://i7k8xvw2kcg0" path="res://Assets/loss menu.png" id="1_6gihb"]
 [ext_resource type="Script" uid="uid://dqvn1lqxp0rou" path="res://UI/LossMenu.gd" id="1_hkdib"]
+[ext_resource type="Script" uid="uid://clkpw3fp46y4v" path="res://UI/Difficulty.gd" id="3_gbucs"]
 [ext_resource type="Theme" uid="uid://dbsd1xgapuwxt" path="res://Assets/menu theme.tres" id="3_oh7ta"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oh7ta"]
@@ -105,6 +106,7 @@ Button/styles/pressed = SubResource("StyleBoxFlat_cbi2a")
 
 [sub_resource type="SystemFont" id="SystemFont_gbucs"]
 font_names = PackedStringArray("Bodoni MT")
+subpixel_positioning = 0
 
 [sub_resource type="Theme" id="Theme_wm8vr"]
 default_font = SubResource("SystemFont_gbucs")
@@ -154,6 +156,7 @@ popup/item_2/text = "medium"
 popup/item_2/id = 2
 popup/item_3/text = "gl hf"
 popup/item_3/id = 3
+script = ExtResource("3_gbucs")
 
 [node name="difficulty label" type="Label" parent="."]
 offset_left = 396.0

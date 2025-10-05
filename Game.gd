@@ -105,21 +105,3 @@ func to_loss_menu() -> void:
 
 func to_super_loss_menu() -> void:
 	get_tree().change_scene_to_packed(preload("uid://rq5he5f2sk7c"))
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
