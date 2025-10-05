@@ -1,8 +1,9 @@
-[gd_scene load_steps=14 format=3 uid="uid://c7hv4k3od7gpo"]
+[gd_scene load_steps=15 format=3 uid="uid://c7hv4k3od7gpo"]
 
 [ext_resource type="Script" uid="uid://dwyvf1b0c4i4w" path="res://UI/LaunchMenu.gd" id="1_24sm8"]
 [ext_resource type="Texture2D" uid="uid://b44pbi3t4m6qv" path="res://Assets/launch menu.png" id="1_rosb5"]
 [ext_resource type="Theme" uid="uid://dbsd1xgapuwxt" path="res://Assets/menu theme.tres" id="2_24sm8"]
+[ext_resource type="Script" uid="uid://clkpw3fp46y4v" path="res://UI/Difficulty.gd" id="4_jdvoo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jdvoo"]
 content_margin_left = 4.0
@@ -167,6 +168,7 @@ popup/item_2/text = "medium"
 popup/item_2/id = 2
 popup/item_3/text = "gl hf"
 popup/item_3/id = 3
+script = ExtResource("4_jdvoo")
 
 [node name="difficulty label" type="Label" parent="."]
 offset_left = 50.0

@@ -1,7 +1,8 @@
-[gd_scene load_steps=15 format=3 uid="uid://rq5he5f2sk7c"]
+[gd_scene load_steps=16 format=3 uid="uid://rq5he5f2sk7c"]
 
 [ext_resource type="Script" uid="uid://ncduyni4ee45" path="res://UI/SuperLoss.gd" id="1_678cu"]
 [ext_resource type="Texture2D" uid="uid://ca5r0iu6trqdt" path="res://Assets/extra loss menu.png" id="2_8jlg7"]
+[ext_resource type="Script" uid="uid://clkpw3fp46y4v" path="res://UI/Difficulty.gd" id="3_8jlg7"]
 [ext_resource type="Theme" uid="uid://dbsd1xgapuwxt" path="res://Assets/menu theme.tres" id="3_x0j8r"]
 
 [sub_resource type="Theme" id="Theme_678cu"]
@@ -184,6 +185,7 @@ popup/item_2/text = "medium"
 popup/item_2/id = 2
 popup/item_3/text = "gl hf"
 popup/item_3/id = 3
+script = ExtResource("3_8jlg7")
 
 [node name="difficulty label" type="Label" parent="."]
 offset_left = 397.0
